@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生態教室：蛇類探索</title>
+    <style>
+        /* 基礎樣式設定 */
+        body {
+            font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f1;
+        }
+
+        /* 頂端圖片樣式 - 寬度 100% */
+        .header-image {
+            width: 100%;
+            display: block;
+        }
+
+        .header-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+            max-height: 500px; /* 限制高度避免過長，可視需求調整或刪除 */
+        }
+
+        /* 內容容器 */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            color: #2c5e1a;
+            font-size: 2.5rem;
+            border-bottom: 2px solid #2c5e1a;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        /* 章節區塊 */
+        section {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #4a7c44;
+            margin-top: 0;
+        }
+
+        /* 蛇類卡片佈局 */
+        .snake-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .snake-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            background: #fafafa;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .snake-card:hover {
+            transform: translateY(-5px);
+            border-color: #2c5e1a;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .snake-card h3 {
+            color: #d35400;
+            margin-top: 0;
+        }
+
+        /* 底部欄 */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #2c5e1a;
+            color: #fff;
+            margin-top: 50px;
+        }
+
+        /* 響應式調整 */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-image">
+        <img src="https://drive.google.com/thumbnail?id=11Y8iOdnRjuS0SB9ZjI3JRt3udXgY8Yfg&sz=w1600" alt="生態教室蛇類介紹圖">
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>生態教室的蛇類夥伴</h1>
+            <p>探索爬行類的美麗與奧秘</p>
+        </header>
+
+        <section>
+            <h2>為什麼要認識蛇？</h2>
+            <p>蛇類在生態系統中扮演著至關重要的角色。牠們是天然的「捕鼠高手」，能有效控制囓齒動物的數量。透過近距離觀察，我們希望能消除大眾對蛇類的恐懼與誤解。</p>
+        </section>
+
+        <section>
+            <h2>熱門成員</h2>
+            <div class="snake-grid">
+                <div class="snake-card">
+                    <h3>玉米蛇 (Corn Snake)</h3>
+                    <p>性格最溫馴的蛇種之一，體色多變且鮮豔，是生態教室中最受小朋友歡迎的互動大使。</p>
+                </div>
+                <div class="snake-card">
+                    <h3>球蟒 (Ball Python)</h3>
+                    <p>因受到威脅時會縮成球狀而得名。牠們動作緩慢，非常適合用來學習如何觀察蛇類的鱗片與呼吸。</p>
+                </div>
+                <div class="snake-card">
+                    <h3>黑眉錦蛇 (Beauty Rat Snake)</h3>
+                    <p>台灣常見的本土大型蛇類，眼睛後方有如黑眉般的條紋，是優雅且精悍的攀爬高手。</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>觀察注意事項</h2>
+            <ul>
+                <li><strong>保持安靜：</strong> 蛇類對震動非常敏感，大聲喧嘩會讓牠們感到壓力。</li>
+                <li><strong>請勿拍打玻璃：</strong> 這會驚嚇到休息中的蛇，請用眼睛仔細觀察。</li>
+                <li><strong>遵循指導：</strong> 若有觸摸體驗活動，請務必先洗手並遵循老師的引導。</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 生態教室 版權所有 | 守護自然的每一份子</p>
+    </footer>
+
+</body>
+</html>
